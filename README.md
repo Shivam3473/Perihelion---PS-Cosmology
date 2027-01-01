@@ -4,7 +4,7 @@
 
 This project investigates the expansion history of the Universe and the nature of dark energy using the **Pantheon+ Type Ia Supernova dataset**.
 
-The primary objective is to constrain cosmological parameters through numerical modelling, statistical inference, and Bayesian analysis. Two cosmological models are investigated: **Lambda Cold Dark Matter ($\Lambda$CDM)** and **wCDM**, an extension in which the dark energy equation-of-state parameter is allowed to vary.
+The primary objective is to constrain cosmological parameters through numerical modelling, statistical inference, and Bayesian analysis. Two cosmological models are investigated: **Lambda Cold Dark Matter ($\Lambda\mathrm{CDM}$)** and **wCDM**, an extension in which the dark energy equation-of-state parameter is allowed to vary.
 
 ---
 
@@ -18,7 +18,7 @@ This project aims to constrain the following cosmological parameters:
 - Nuisance parameter, $\mathcal{M}$.
 - Dark energy equation-of-state parameter, $w$.
 
-The analysis progresses from the standard flat $\Lambda$CDM model to flat wCDM, using likelihood-based optimization, posterior estimation, and Markov Chain Monte Carlo (MCMC) sampling.
+The analysis progresses from the standard flat $\Lambda\mathrm{CDM}$ model to flat wCDM, using likelihood-based optimization, posterior estimation, and Markov Chain Monte Carlo (MCMC) sampling.
 
 ## 2. Dataset
 
@@ -34,7 +34,7 @@ The corresponding rows and columns are selected from the covariance matrix to pr
 
 ## 3. Cosmological Models
 
-### 3.1 Flat $\Lambda$CDM
+### 3.1 Flat $\Lambda\mathrm{CDM}$
 
 The dimensionless Hubble parameter is
 
@@ -54,7 +54,7 @@ $$\theta = (\Omega_m, \mathcal{M}).$$
 
 ### 3.2 Flat wCDM
 
-The wCDM model generalizes $\Lambda$CDM by allowing the dark energy equation-of-state parameter $w$ to vary.
+The wCDM model generalizes $\Lambda\mathrm{CDM}$ by allowing the dark energy equation-of-state parameter $w$ to vary.
 
 Its expansion function is
 
@@ -64,7 +64,7 @@ The parameter space is now
 
 $$\theta = (\Omega_m, w, \mathcal{M}).$$
 
-The $\Lambda$CDM model is recovered when
+The $\Lambda\mathrm{CDM}$ model is recovered when
 
 $$w = -1.$$
 
@@ -113,7 +113,7 @@ This method accounts for correlations between supernova observations while avoid
 
 ### 4.3 Parameter Estimation and Bayesian Inference
 
-For the $\Lambda$CDM model, the analysis includes:
+For the $\Lambda\mathrm{CDM}$ model, the analysis includes:
 
 - Maximum-likelihood estimation using Nelder–Mead optimization.
 - Construction of two-dimensional posterior grids.
@@ -131,7 +131,7 @@ The wCDM analysis extends the parameter space to three dimensions and includes:
 
 ### 4.4 Model Comparison
 
-The $\Lambda$CDM and wCDM models are compared using:
+The $\Lambda\mathrm{CDM}$ and wCDM models are compared using:
 
 - Akaike Information Criterion (AIC).
 - Corrected Akaike Information Criterion (AICc).
@@ -150,9 +150,9 @@ The Hubble diagram compares the observed Pantheon+ supernova apparent magnitudes
 
 The residual plot highlights the deviations between observations and the corresponding cosmological models.
 
-![Pantheon+ Hubble diagram and residuals](Images/hubble_diagram.png)
+![Pantheon+ Hubble diagram and residuals](Images/hubble_diagram.png.png)
 
-### 5.2 Flat $\Lambda$CDM Constraints
+### 5.2 Flat $\Lambda\mathrm{CDM}$ Constraints
 
 The exact posterior grid, Metropolis–Hastings sampler, and `emcee` ensemble sampler provide consistent constraints on the cosmological parameters.
 
@@ -202,7 +202,7 @@ The three-dimensional corner plot is shown below.
 
 ### 5.5 Model Comparison
 
-The differences in model-comparison statistics are calculated as wCDM minus $\Lambda$CDM.
+The differences in model-comparison statistics are calculated as wCDM minus $\Lambda\mathrm{CDM}$.
 
 | Quantity | Difference |
 |---|---:|
@@ -211,7 +211,7 @@ The differences in model-comparison statistics are calculated as wCDM minus $\La
 | $`\Delta\mathrm{AICc}`$ | $`+1.56`$ |
 | $`\Delta\mathrm{BIC}`$ | $`+6.92`$ |
 
-The Bayes factor also favours $\Lambda$CDM, with an approximate preference of $6:1$.
+The Bayes factor also favours $\Lambda\mathrm{CDM}$, with an approximate preference of $6:1$.
 
 Although wCDM provides a slightly lower minimum chi-squared value, the improvement is insufficient to justify the additional parameter under the information criteria considered.
 
@@ -251,7 +251,7 @@ Perihelion---PS-Cosmology/
 │   └── Readme.md
 │
 ├── Images/
-│   ├── hubble_diagram.png
+│   ├── hubble_diagram.png.png
 │   ├── lcdm_posterior.png
 │   ├── mcmc_diagnostics.png
 │   ├── wcdm_corner_plot.png
@@ -305,7 +305,7 @@ This project presents a computational investigation of dark energy using Type Ia
 
 Starting from numerical luminosity-distance modelling, it develops a parameter-inference pipeline incorporating correlated likelihoods, posterior estimation, MCMC sampling, and cosmological model comparison.
 
-The results favour the simpler $\Lambda$CDM description under the information criteria considered. However, this does not establish that the dark energy equation-of-state parameter must be exactly $w=-1$. Rather, the supernova analysis does not provide sufficient statistical motivation for introducing an additional free parameter.
+The results favour the simpler $\Lambda\mathrm{CDM}$ description under the information criteria considered. However, this does not establish that the dark energy equation-of-state parameter must be exactly $w=-1$. Rather, the supernova analysis does not provide sufficient statistical motivation for introducing an additional free parameter.
 
 Combining supernova observations with other cosmological probes, particularly Baryon Acoustic Oscillations (BAO) and Cosmic Microwave Background (CMB) measurements, would provide further constraints on the expansion history of the Universe.
 
