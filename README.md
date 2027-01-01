@@ -185,7 +185,7 @@ The Hubble diagram compares the observed Pantheon+ supernova apparent magnitudes
 
 The residual plot highlights the deviations between observations and the corresponding cosmological models.
 
-![Pantheon+ Hubble diagram and residuals](Images/hubble_diagram.png)
+![Pantheon+ Hubble diagram and residuals](Images/hubble_diagram.png.png)
 
 ### 5.2 Flat $\Lambda$CDM Constraints
 
