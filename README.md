@@ -1,4 +1,3 @@
-
 # Perihelion — PS Cosmology
 
 ### Measuring Dark Energy with Type Ia Supernovae: Bayesian Parameter Inference from Pantheon+
@@ -23,13 +22,11 @@ The analysis progresses from the standard flat $\Lambda$CDM model to flat wCDM, 
 
 ## 2. Dataset
 
-The analysis uses the **Pantheon+SH0ES Type Ia Supernova dataset**, consisting of 1701 observations and an associated $1701\times1701$ covariance matrix.
+The analysis uses the **Pantheon+SH0ES Type Ia Supernova dataset**, consisting of 1701 observations and an associated $1701 \times 1701$ covariance matrix.
 
 A redshift cut of
 
-$$
-z_{\rm HD}>0.01
-$$
+$$z_{\mathrm{HD}} > 0.01$$
 
 is applied, leaving **1590 supernova observations** for the analysis.
 
@@ -41,31 +38,19 @@ The corresponding rows and columns are selected from the covariance matrix to pr
 
 The dimensionless Hubble parameter is
 
-$$
-E(z)=\sqrt{\Omega_m(1+z)^3+(1-\Omega_m)}.
-$$
+$$E(z) = \sqrt{\Omega_m(1+z)^3 + (1-\Omega_m)}.$$
 
 The dimensionless luminosity distance is
 
-$$
-\widetilde d_L =
-(1+z_{\rm HEL})
-\int_0^{z_{\rm HD}}\frac{dz'}{E(z')}.
-$$
+$$\widetilde{d}_L = (1 + z_{\mathrm{HEL}}) \int_0^{z_{\mathrm{HD}}} \frac{dz'}{E(z')}.$$
 
 The theoretical apparent magnitude is modelled as
 
-$$
-m_{\rm model}
-=
-5\log_{10}(\widetilde d_L)+\mathcal{M}.
-$$
+$$m_{\mathrm{model}} = 5\log_{10}(\widetilde{d}_L) + \mathcal{M}.$$
 
 The free parameters are
 
-$$
-\theta=(\Omega_m,\mathcal{M}).
-$$
+$$\theta = (\Omega_m, \mathcal{M}).$$
 
 ### 3.2 Flat wCDM
 
@@ -73,25 +58,15 @@ The wCDM model generalizes $\Lambda$CDM by allowing the dark energy equation-of-
 
 Its expansion function is
 
-$$
-E(z)=
-\sqrt{
-\Omega_m(1+z)^3+
-(1-\Omega_m)(1+z)^{3(1+w)}
-}.
-$$
+$$E(z) = \sqrt{\Omega_m(1+z)^3 + (1-\Omega_m)(1+z)^{3(1+w)}}.$$
 
 The parameter space is now
 
-$$
-\theta=(\Omega_m,w,\mathcal{M}).
-$$
+$$\theta = (\Omega_m, w, \mathcal{M}).$$
 
 The $\Lambda$CDM model is recovered when
 
-$$
-w=-1.
-$$
+$$w = -1.$$
 
 ---
 
@@ -114,35 +89,25 @@ This approach provides an efficient way to evaluate luminosity distances repeate
 
 The residual vector is defined as
 
-$$
-\mathbf r=\mathbf m_{\rm obs}-\mathbf m_{\rm model}.
-$$
+$$\mathbf{r} = \mathbf{m}_{\mathrm{obs}} - \mathbf{m}_{\mathrm{model}}.$$
 
 The correlated chi-squared statistic is
 
-$$
-\chi^2=\mathbf r^T C^{-1}\mathbf r,
-$$
+$$\chi^2 = \mathbf{r}^T C^{-1} \mathbf{r},$$
 
 where $C$ is the full covariance matrix.
 
 Rather than explicitly calculating the inverse of the covariance matrix, Cholesky decomposition is used:
 
-$$
-C=LL^T.
-$$
+$$C = L L^T.$$
 
 Solving
 
-$$
-L\mathbf y=\mathbf r
-$$
+$$L\mathbf{y} = \mathbf{r}$$
 
 allows the chi-squared statistic to be evaluated as
 
-$$
-\chi^2=\mathbf y^T\mathbf y.
-$$
+$$\chi^2 = \mathbf{y}^T \mathbf{y}.$$
 
 This method accounts for correlations between supernova observations while avoiding explicit matrix inversion.
 
@@ -185,7 +150,7 @@ The Hubble diagram compares the observed Pantheon+ supernova apparent magnitudes
 
 The residual plot highlights the deviations between observations and the corresponding cosmological models.
 
-![Pantheon+ Hubble diagram and residuals](Images/hubble_diagram.png.png)
+![Pantheon+ Hubble diagram and residuals](Images/hubble_diagram.png)
 
 ### 5.2 Flat $\Lambda$CDM Constraints
 
@@ -195,9 +160,9 @@ The approximate results are:
 
 | Parameter | Result |
 |---|---:|
-| Matter density, $\Omega_m$ | $0.332\pm0.018$ |
-| Nuisance parameter, $\mathcal{M}$ | $23.807\pm0.007$ |
-| Minimum $\chi^2$ | $1402.92$ |
+| Matter density, $`\Omega_m`$ | $`0.332 \pm 0.018`$ |
+| Nuisance parameter, $`\mathcal{M}`$ | $`23.807 \pm 0.007`$ |
+| Minimum $`\chi^2`$ | $`1402.92`$ |
 
 The marginalized posterior distributions and joint parameter constraints are shown below.
 
@@ -225,9 +190,9 @@ The approximate marginalized posterior constraints are:
 
 | Parameter | Result |
 |---|---:|
-| Matter density, $\Omega_m$ | $0.295^{+0.064}_{-0.076}$ |
-| Equation-of-state parameter, $w$ | $-0.906^{+0.141}_{-0.160}$ |
-| Nuisance parameter, $\mathcal{M}$ | $23.811\pm0.009$ |
+| Matter density, $`\Omega_m`$ | $`0.295^{+0.064}_{-0.076}`$ |
+| Equation-of-state parameter, $`w`$ | $`-0.906^{+0.141}_{-0.160}`$ |
+| Nuisance parameter, $`\mathcal{M}`$ | $`23.811 \pm 0.009`$ |
 
 The joint posterior distributions reveal correlations between the cosmological parameters, particularly between $\Omega_m$ and $w$.
 
@@ -241,10 +206,10 @@ The differences in model-comparison statistics are calculated as wCDM minus $\La
 
 | Quantity | Difference |
 |---|---:|
-| $\Delta\chi^2$ | $-0.45$ |
-| $\Delta\mathrm{AIC}$ | $+1.55$ |
-| $\Delta\mathrm{AICc}$ | $+1.56$ |
-| $\Delta\mathrm{BIC}$ | $+6.92$ |
+| $`\Delta\chi^2`$ | $`-0.45`$ |
+| $`\Delta\mathrm{AIC}`$ | $`+1.55`$ |
+| $`\Delta\mathrm{AICc}`$ | $`+1.56`$ |
+| $`\Delta\mathrm{BIC}`$ | $`+6.92`$ |
 
 The Bayes factor also favours $\Lambda$CDM, with an approximate preference of $6:1$.
 
@@ -309,7 +274,7 @@ Perihelion---PS-Cosmology/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/Shivam3473/Perihelion---PS-Cosmology.git
+git clone [https://github.com/Shivam3473/Perihelion---PS-Cosmology.git](https://github.com/Shivam3473/Perihelion---PS-Cosmology.git)
 ```
 
 ### Navigate to the project directory
@@ -361,8 +326,8 @@ Combining supernova observations with other cosmological probes, particularly Ba
 
 ---
 
-**Project:** Perihelion — PS Cosmology : Measuring Dark Energy with Type la Supernovae: Bayesian Parameter Inference from Pantheon +
+**Project:** Perihelion — PS Cosmology: Measuring Dark Energy with Type Ia Supernovae: Bayesian Parameter Inference from Pantheon+  
 **Institution:** IIT Kharagpur  
-**Author:** Shivam Tibrewal
-**Mail :** tibrewalshivam05@gmail.com 
+**Author:** Shivam Tibrewal  
+**Mail:** tibrewalshivam05@gmail.com  
 **GitHub:** [Shivam3473/Perihelion---PS-Cosmology](https://github.com/Shivam3473/Perihelion---PS-Cosmology)
